@@ -31,3 +31,10 @@ Les maquettes de l’interface utilisateur ont été réalisées avec Figma.
 Elles regroupent l’ensemble des écrans de l'application mobile ainsi que l’affichage prévu pour le moniteur partagé dans le foyer.
 
 lien du figma : https://www.figma.com/design/DWFY4UBlnQS45ZmFmRBRZZ/Untitled?node-id=0-1&t=352vmdHeHVsv0W0n-1
+
+## Objectifs et valeur ajoutée du projet
+
+<li>Application dédiée au foyer : conçue spécifiquement pour gérer les tâches d’un foyer, colocation ou couple, contrairement aux applis généralistes.</li>
+<li>Réduction des conflits : facilite la répartition et le suivi des tâches pour éviter les tensions.</li>
+<li>Inclusivité : prend en compte les membres sans smartphone ou avec un téléphone ancien (enfants, personnes âgées).</li>
+<li>Affichage partagé : un moniteur accessible à tous permet de consulter les tâches facilement, assurant une participation collective.</li>
