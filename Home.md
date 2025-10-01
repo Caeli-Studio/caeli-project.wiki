@@ -8,3 +8,19 @@ Welcome to the caeli-project wiki!
 | ........  | ........ |
 | ........  | ........ |
 | ........  | ........ |
+
+## Déscription du projet 
+
+Ce projet est une application mobile développée en React Native, conçue pour améliorer l'organisation des tâches au sein d'un foyer (famille, colocation, etc.).
+Elle permet aux membres du foyer de créer, attribuer, et suivre efficacement les tâches ménagères ou quotidiennes à réaliser.
+
+Chaque utilisateur peut :
+
+<li>Créer des tâches avec des détails (titre, description, date, etc.)</li>
+<li>Répartir les tâches entre les différents membres du foyer</li>
+<li>Consulter le calendrier des tâches à venir</li>
+<li>Suivre l’avancement de ce qui a été fait ou reste à faire</li>
+
+L'application propose également un accès via un moniteur (écran partagé dans le foyer), sur lequel un membre peut se connecter et visualiser en temps réel les tâches assignées, le calendrier ou d'autres informations importantes.
+
+L’objectif principal est de favoriser la communication et la répartition équitable des tâches dans un foyer, tout en simplifiant le suivi grâce à une interface intuitive accessible depuis un smartphone ou un écran partagé.
