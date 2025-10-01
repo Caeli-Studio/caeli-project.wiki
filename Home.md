@@ -24,3 +24,10 @@ Chaque utilisateur peut :
 L'application propose également un accès via un moniteur (écran partagé dans le foyer), sur lequel un membre peut se connecter et visualiser en temps réel les tâches assignées, le calendrier ou d'autres informations importantes.
 
 L’objectif principal est de favoriser la communication et la répartition équitable des tâches dans un foyer, tout en simplifiant le suivi grâce à une interface intuitive accessible depuis un smartphone ou un écran partagé.
+
+## Maquettes de l'application
+
+Les maquettes de l’interface utilisateur ont été réalisées avec Figma.
+Elles regroupent l’ensemble des écrans de l'application mobile ainsi que l’affichage prévu pour le moniteur partagé dans le foyer.
+
+lien du figma : https://www.figma.com/design/DWFY4UBlnQS45ZmFmRBRZZ/Untitled?node-id=0-1&t=352vmdHeHVsv0W0n-1
