@@ -52,5 +52,6 @@ lien du figma : https://www.figma.com/design/DWFY4UBlnQS45ZmFmRBRZZ/Untitled?nod
 ## Liste des contraintes
 
 ### contraintes techniques 
-<li>Limitation de connexion : le moniteur ne permet qu’à un seul utilisateur d’être connecté simultanément.</li>
-<li>Connectivité : le moniteur doit être connecté en permanence au réseau → coupure internet = informations non mises à jour.</li>
+- **Limitation de connexion** : le moniteur ne permet qu’à un seul utilisateur d’être connecté simultanément.  
+- **Connectivité** : le moniteur doit être connecté en permanence au réseau → coupure internet = informations non mises à jour. 
+- **Consommation électrique** : le moniteur et le système doivent rester économes en énergie, surtout si l'écran est allumé en permanence.
