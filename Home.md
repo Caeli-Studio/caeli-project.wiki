@@ -48,3 +48,9 @@ lien du figma : https://www.figma.com/design/DWFY4UBlnQS45ZmFmRBRZZ/Untitled?nod
 <li>Réduction des conflits : facilite la répartition et le suivi des tâches pour éviter les tensions.</li>
 <li>Inclusivité : prend en compte les membres sans smartphone ou avec un téléphone ancien (enfants, personnes âgées).</li>
 <li>Affichage partagé : un moniteur accessible à tous permet de consulter les tâches facilement, assurant une participation collective.</li>
+
+## Liste des contraintes
+
+### contraintes techniques 
+<li>Limitation de connexion : le moniteur ne permet qu’à un seul utilisateur d’être connecté simultanément.</li>
+<li>Connectivité : le moniteur doit être connecté en permanence au réseau → coupure internet = informations non mises à jour.</li>
