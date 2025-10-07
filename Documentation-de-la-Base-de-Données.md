@@ -279,4 +279,3 @@ Journal d’audit complet.
 Cette base couvre l’intégralité des besoins définis dans les User Stories P0 et P1.  
 Elle est **sécurisée, cohérente et extensible**, et constitue une fondation robuste pour l’application.
 
-Tous les membres de l’équipe peuvent s’appuyer sur cette documentation pour implémenter leurs fonctionnalités **sans avoir à explorer la base manuellement**.
