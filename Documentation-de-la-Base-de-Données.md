@@ -3,20 +3,20 @@ Projet : Gestion de Tâches Familiales & Groupes
 
 ---
 
-## 🧭 Introduction
+##  Introduction
 
 Cette base de données constitue le **cœur métier** de notre application.  
 Elle gère toute la logique de gestion collaborative de tâches dans un contexte de **foyer, colocation, association ou entreprise**.
 
 Elle permet :
 
-- 👤 La gestion des utilisateurs, groupes et rôles  
-- ✅ La création, assignation, transfert et suivi de tâches  
-- 🔔 Les notifications, pings et demandes d’échange  
-- 📅 L’intégration calendrier (Google/Apple)  
-- 📲 Les connexions QR sur écran commun  
-- 📜 L’audit complet des actions  
-- 🔐 La sécurité des données (RLS, permissions, rôles)
+-  La gestion des utilisateurs, groupes et rôles  
+-  La création, assignation, transfert et suivi de tâches  
+-  Les notifications, pings et demandes d’échange  
+-  L’intégration calendrier (Google/Apple)  
+-  Les connexions QR sur écran commun  
+-  L’audit complet des actions  
+-  La sécurité des données (RLS, permissions, rôles)
 
 **Objectif :** fournir un backend robuste et sécurisé que le frontend peut interroger simplement via des **fonctions RPC**.
 
@@ -37,7 +37,7 @@ Elle permet :
 
 ---
 
-## 📊 Structure générale
+##  Structure générale
 
 La base de données est composée de :
 
@@ -49,7 +49,7 @@ La base de données est composée de :
 
 ---
 
-## 👤 Utilisateurs & Groupes
+##  Utilisateurs & Groupes
 
 ### `profiles`
 Stocke les informations de base d’un utilisateur.
@@ -93,7 +93,7 @@ Lien entre un utilisateur et un groupe, avec rôle et permissions.
 
 ---
 
-## ✅ Tâches & Assignations
+##  Tâches & Assignations
 
 ### `tasks`
 Liste de toutes les tâches.
@@ -145,7 +145,7 @@ Gère les échanges et dons de tâches.
 
 ---
 
-## 🔔 Transferts & Notifications
+##  Transferts & Notifications
 
 ### `notifications`
 Système de messages internes pour événements importants.
@@ -177,7 +177,7 @@ Gère les connexions QR pour écran commun.
 
 ---
 
-## ⚙️ Préférences & Calendrier
+##  Préférences & Calendrier
 
 ### `calendar_connections`
 Stocke les connexions OAuth aux agendas externes.
@@ -209,7 +209,7 @@ Préférences par membre et par groupe.
 
 ---
 
-## 📜 Audit & Historique
+##  Audit & Historique
 
 ### `audit_log`
 Journal d’audit complet.
@@ -229,7 +229,7 @@ Journal d’audit complet.
 
 ---
 
-## 🧠 Fonctions RPC
+##  Fonctions RPC
 
 | Fonction | Description |
 |----------|-------------|
@@ -245,7 +245,7 @@ Journal d’audit complet.
 
 ---
 
-## 📊 Vues disponibles
+##  Vues disponibles
 
 | Vue | Description |
 |------|------------|
@@ -255,7 +255,7 @@ Journal d’audit complet.
 
 ---
 
-## 🔐 Sécurité & RLS
+##  Sécurité & RLS
 
 - RLS activé sur **toutes les tables**  
 - Policies personnalisées pour chaque table  
@@ -264,7 +264,7 @@ Journal d’audit complet.
 
 ---
 
-## ✅ Bonnes pratiques
+##  Bonnes pratiques
 
 - ⚙️ Toujours utiliser les **fonctions RPC** pour interagir avec la base  
 - 📊 Utiliser les **vues** pour l’affichage des listes et dashboards  
@@ -274,7 +274,7 @@ Journal d’audit complet.
 
 ---
 
-## 📌 Conclusion
+##  Conclusion
 
 Cette base couvre l’intégralité des besoins définis dans les User Stories P0 et P1.  
 Elle est **sécurisée, cohérente et extensible**, et constitue une fondation robuste pour l’application.
