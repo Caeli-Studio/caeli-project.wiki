@@ -244,6 +244,11 @@ Journal d’audit complet.
 | `unclaim_task` | Se désister d’une tâche |
 
 ---
+## Schéma db
+<img alt="Untitled diagram-2025-10-15-085023" 
+     src="https://github.com/user-attachments/assets/fca97ff6-4a22-430a-a23b-4cf00e30aae5" 
+     style="max-width: 100%; height: auto; display: block;" />
+---
 
 ##  Vues disponibles
 
