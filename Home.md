@@ -51,26 +51,27 @@ Ce projet est réalisé par des étudiants de l’**EPHEC** dans le cadre du **c
 - **Edward**  
 - **NARCISI Emanuel**  
 - **Baris**  
-- **Sean**  
+- **Sean**
+- **ROGIER Noah**  
 - **JONES Cian**
 
 ---
 
-## 📅 Avancement
+## Avancement
 
 | Étape | Statut |
 |-------|--------|
-| 🧠 Définition du concept | ✅ |
-| 🔧 Choix du matériel | ✅ |
-| 🏗️ Conception de l’architecture logicielle | ✅ |
-| ☁️ Mise en place du backend | ✅ |
-| 📲 Développement de l’application mobile | ✅ |
-| 🖥️ Développement de l’écran connecté | 🚧 En cours |
-| 🧪 Tests et validation | ⏳ À venir |
+| Définition du concept | ✅ |
+| Choix du matériel | ✅ |
+| Conception de l’architecture logicielle | ✅ |
+| Mise en place du backend | ✅ |
+| Développement de l’application mobile | 🚧 En cours |
+| Développement de l’écran connecté | 🚧 En cours |
+| Tests et validation | ⏳ À venir |
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 La documentation technique, les schémas d’architecture et les tutoriels d’installation seront progressivement ajoutés dans ce wiki au fur et à mesure de l’avancement du projet.
 
