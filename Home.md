@@ -50,7 +50,7 @@ Ce projet est réalisé par des étudiants de l’**EPHEC** dans le cadre du **c
 
 - **Edward**  
 - **NARCISI Emanuel**  
-- **Baris**  
+- **Baris Ozcelik**  
 - **Sean**
 - **ROGIER Noah**  
 - **JONES Cian**
